@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "ETL_LoL_eSports", "ETL_LoL_eSports.dtproj", "{436856B5-A0B4-4508-3720-127C681ECBEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{436856B5-A0B4-4508-3720-127C681ECBEA}.Development|Default.ActiveCfg = Development
+		{436856B5-A0B4-4508-3720-127C681ECBEA}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {204EB6D6-3C39-4E35-BFA1-087D14138E9A}
+	EndGlobalSection
+EndGlobal
